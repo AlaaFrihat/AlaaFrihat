@@ -30,9 +30,9 @@ Currently training in **Orange Coding Academy's .NET Full-Stack bootcamp**: Agil
 | Project | What it is / my part |
 |---|---|
 | [**VELORA**](https://github.com/E-Commerce-Smart/AmazonOpenAI) | AI-powered event-planning marketplace, 7-person team. **My part:** the AI customer-support chat (answers in the customer's language from the FAQ and their bookings), 5 of the 21 AI planning tools, digital contracts with on-screen signatures, and admin approval pages. Angular · Firebase · Cloud Functions |
-| [**Tender Management System**](https://github.com/STMS-Projectt/STMS) | Tender platform: company submissions, bid evaluation and winner selection, 5 user roles. **My part:** full-stack features and AI integration for the Evaluation and Top Committees. ASP.NET MVC · EF Core · SQL Server |
+| [**Tender Management System**](https://github.com/STMS-Projectt/STMS) | B2B procurement and tender platform: requisitions, tenders, Ollama-powered AI bid analysis, multi-committee evaluation and final awarding. **My part:** Face-ID biometric login (enrollment, verification and enforcement middleware). ASP.NET Core MVC · EF Core · SQL Server |
 | [**University Internship Management System**](https://github.com/University-Internship-Management-System/Final_Work) | 5 user roles (student, faculty, company, dean, training supervisor). **My part:** Full-Stack Developer & Product Owner. ASP.NET Web Forms · Firebase · Google Auth |
-| [**HR Management System**](https://github.com/HRmanagementG1/HR_ManagementG1) | Team of 6. Employee workspace (leave requests, task board, policies, meetings, feedback) and an HR dashboard. HTML · CSS · JavaScript · LocalStorage · Playwright tests |
+| [**HR Management System**](https://github.com/HRmanagementG1/HR_ManagementG1) | Team of 6: employee workspace and HR dashboard (tasks, leave, policies, meetings, feedback). **My part:** the employee-management pages: add employee, all-employees directory with details, employee profile and edit profile, and an information page. HTML · CSS · JavaScript · LocalStorage · [Live demo](https://hrmanagementg1.github.io/HR_ManagementG1/) |
 
 ## 🌐 Languages
 Arabic (native) · English (intermediate)
